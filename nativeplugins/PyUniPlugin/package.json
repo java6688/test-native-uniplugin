@@ -1,0 +1,20 @@
+{
+	"name": "PyUniPlugin",
+	"id": "PyUniPlugin",
+	"version": "0.0.1",
+	"description": "我的第一个原生插件插件",
+	"_dp_type":"nativeplugin",
+	"_dp_nativeplugin":{
+		"android": {
+			"plugins": [
+				{
+          "type": "module",
+          "name": "PyUniPlugin",
+          "class": "top.stopstop.py_uniplugin.PyUniPlugin"
+        }
+			],
+			"integrateType": "aar",
+			"minSdkVersion" : 24
+		}
+	}
+}
